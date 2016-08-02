@@ -1,10 +1,6 @@
-xsd ProcessOrder.xsd /c /nologo /f /n:Protein.ShopFloor.Shared.Common.Entities
+xsd ProcessOrder.xsd /c /nologo /f /n:<SomeNameSpace>
 
 
-using Protein.ShopFloor.Shared.Common.Entities;
-using Protein.ShopFloor.Dashboard.Controllers;
-using Protein.ShopFloor.Dashboard.Models;
-using Protein.ShopFloor.Shared.Common.Repositories;
 using System.Collections.Generic;
 using System.Web.Mvc;
 using Moq;
