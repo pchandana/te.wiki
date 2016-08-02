@@ -1,4 +1,4 @@
-C:\JBS\Docs\CaseReady\Process Order Download\gen>xsd ProcessOrder.xsd /c /nologo /f /n:Protein.ShopFloor.Shared.Common.Entities
+xsd ProcessOrder.xsd /c /nologo /f /n:Protein.ShopFloor.Shared.Common.Entities
 config.Formatters.XmlFormatter.UseXmlSerializer
 http://andypottsblog.blogspot.com/2014/03/posting-xml-to-webapi.html
  public async Task<HttpResponseMessage> ProcessOrderSave([FromBody]ProcessOrder xml)//(HttpRequestMessage request)//[FromBody]string processOrderXml)
