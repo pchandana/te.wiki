@@ -1,3 +1,13 @@
+
+declare @param as bit = 1;
+SELECT TOP 1000 [Name]
+      ,[approveddate]
+  FROM [sample].[dbo].[deliveries]
+ WHERE 1 = (case when (case when approveddate is null then @param end) = 0 then 1 
+ when (case when approveddate is null or approveddate is not null then @param end) = 1 then 1
+ else 0 end)
+
+
 xsd ProcessOrder.xsd /c /nologo /f /n:Protein.ShopFloor.Shared.Common.Entities
 config.Formatters.XmlFormatter.UseXmlSerializer
 http://andypottsblog.blogspot.com/2014/03/posting-xml-to-webapi.html
